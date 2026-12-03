@@ -1,0 +1,219 @@
+{
+  "n_incluidos": 29,
+  "por_nivel": {
+    "B": 15,
+    "A": 8,
+    "C": 6
+  },
+  "por_region": {
+    "Otras regiones": 10,
+    "Iberoamérica": 10,
+    "No determinada": 9
+  },
+  "por_sector": {
+    "Agencias de viajes": 5,
+    "PYMES generales": 5,
+    "PYMES turísticas": 4,
+    "PYMES hoteleras": 3,
+    "Empresas en general": 2,
+    "Hoteles": 2,
+    "Revisión general": 1,
+    "Hoteles, agencias y TTOO": 1,
+    "CRM general": 1,
+    "Turismo": 1,
+    "Turismo y hospitalidad": 1,
+    "Operadora/agencia": 1,
+    "PYMES turísticas (incl. agencias)": 1,
+    "Sector turismo": 1
+  },
+  "por_anio": {
+    "2004": 1,
+    "2005": 1,
+    "2006": 1,
+    "2013": 2,
+    "2014": 4,
+    "2015": 1,
+    "2017": 4,
+    "2018": 1,
+    "2019": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 3,
+    "2025": 8
+  },
+  "por_pais": {
+    "n/d": 9,
+    "España": 5,
+    "Italia": 2,
+    "México": 2,
+    "Ecuador": 2,
+    "EE. UU.": 2,
+    "Sudáfrica": 2,
+    "Colombia": 1,
+    "Egipto": 1,
+    "Malasia": 1,
+    "Vietnam": 1,
+    "Turquía": 1
+  },
+  "n_agencias_de_viajes": 7,
+  "n_registros_examinados": 59,
+  "decisiones": {
+    "Incluido": 29,
+    "Excluido": 24,
+    "Pendiente": 6
+  },
+  "conteo_conceptos": {
+    "B1": 5,
+    "B2": 4,
+    "B3": 3,
+    "B4": 5,
+    "B5": 4,
+    "B6": 2,
+    "B7": 4,
+    "B8": 2,
+    "B9": 2,
+    "V-TEC": 4,
+    "V-ORG": 5,
+    "V-CAP": 4,
+    "V-ENT": 3,
+    "V-PROC": 4,
+    "I1": 5,
+    "I2": 2,
+    "I3": 6,
+    "I4": 5
+  },
+  "conteo_iberoamerica": {
+    "B1": 2,
+    "B2": 0,
+    "B3": 0,
+    "B4": 2,
+    "B5": 3,
+    "B6": 0,
+    "B7": 1,
+    "B8": 0,
+    "B9": 1,
+    "V-TEC": 3,
+    "V-ORG": 2,
+    "V-CAP": 1,
+    "V-ENT": 1,
+    "V-PROC": 1,
+    "I1": 3,
+    "I2": 1,
+    "I3": 4,
+    "I4": 0
+  },
+  "conteo_nivelA": {
+    "B1": 3,
+    "B2": 1,
+    "B3": 1,
+    "B4": 2,
+    "B5": 1,
+    "B6": 1,
+    "B7": 2,
+    "B8": 2,
+    "B9": 2,
+    "V-TEC": 1,
+    "V-ORG": 2,
+    "V-CAP": 1,
+    "V-ENT": 1,
+    "V-PROC": 2,
+    "I1": 1,
+    "I2": 1,
+    "I3": 1,
+    "I4": 4
+  },
+  "anio_medio": {
+    "B1": 2018.8,
+    "B2": 2014.5,
+    "B3": 2008.0,
+    "B4": 2020.4,
+    "B5": 2024.75,
+    "B6": 2019.5,
+    "B7": 2017.25,
+    "B8": 2015.5,
+    "B9": 2019.5,
+    "V-TEC": 2021.25,
+    "V-ORG": 2016.4,
+    "V-CAP": 2017.25,
+    "V-ENT": 2018.3333333333333,
+    "V-PROC": 2010.25,
+    "I1": 2018.2,
+    "I2": 2009.0,
+    "I3": 2018.3333333333333,
+    "I4": 2012.6
+  },
+  "n_nodos": 18,
+  "n_aristas": 77,
+  "densidad_red": 0.503,
+  "n_clusters": 3,
+  "clusters": {
+    "1": [
+      "B1",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "V-ENT",
+      "V-TEC"
+    ],
+    "2": [
+      "B2",
+      "B3",
+      "I1",
+      "I4",
+      "V-ORG"
+    ],
+    "3": [
+      "I2",
+      "I3",
+      "V-CAP",
+      "V-PROC"
+    ]
+  },
+  "top_pares": [
+    [
+      "B1",
+      "B4",
+      3
+    ],
+    [
+      "B1",
+      "V-ORG",
+      3
+    ],
+    [
+      "B2",
+      "V-ORG",
+      3
+    ],
+    [
+      "B4",
+      "V-ORG",
+      3
+    ],
+    [
+      "V-ORG",
+      "I1",
+      3
+    ],
+    [
+      "B1",
+      "B5",
+      2
+    ],
+    [
+      "B1",
+      "B6",
+      2
+    ],
+    [
+      "B1",
+      "B7",
+      2
+    ]
+  ],
+  "conceptos_por_estudio_media": 2.38,
+  "estudios_sin_codigos": 4
+}

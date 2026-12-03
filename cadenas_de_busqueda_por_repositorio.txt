@@ -1,0 +1,98 @@
+CADENAS DE BÚSQUEDA POR REPOSITORIO (para reproducir o ampliar la revisión)
+Fecha de elaboración: 2026-11-28
+
+IMPORTANTE: en esta versión preliminar el redactor NO ejecutó búsquedas nativas en estos repositorios.
+Las consultas realmente ejecutadas (vía buscador web general) están en bitacora_busquedas.csv.
+Las cadenas siguientes son las que debe ejecutar el autor en cada interfaz nativa (adaptando operadores).
+
+CADENA BASE EN ESPAÑOL (SciELO, Dialnet, Redalyc, CORE, DOAJ):
+("gestión de relaciones con clientes" OR "gestión de la relación con el cliente" OR CRM) AND ("agencias de viajes" OR "agencia de viajes" OR "pymes turísticas" OR "operadores turísticos") AND (adopción OR barreras OR implementación OR indicadores OR fidelización OR lealtad)
+
+CADENA BASE EN INGLÉS (EBSCO, Lens.org, OpenAlex, Google Scholar):
+("customer relationship management" OR "CRM system*" OR "e-CRM") AND ("travel agenc*" OR "tourism SME*" OR "small tourism enterprise*" OR "tour operator*") AND (adopt* OR implement* OR barrier* OR "critical success factor*" OR performance OR measur*)
+
+=== EBSCO (Business Source / Hospitality & Tourism Complete) ===
+URL: https://search.ebscohost.com
+Idiomas: Inglés + español
+Campos: Título, resumen, palabras clave
+Filtros: 2005–2026; texto completo opcional
+Cadena: ("customer relationship management" OR "CRM system*" OR "e-CRM") AND ("travel agenc*" OR "tourism SME*" OR "small tourism enterprise*" OR "tour operator*") AND (adopt* OR implement* OR barrier* OR "critical success factor*" OR performance OR measur*)
+Estado: Requiere acceso institucional; NO ejecutado por el redactor
+
+=== SciELO ===
+URL: https://search.scielo.org
+Idiomas: Español + portugués + inglés
+Campos: Título, resumen, palabras clave
+Filtros: 2005–2026
+Cadena: ("gestión de relaciones con clientes" OR "gestión de la relación con el cliente" OR CRM) AND ("agencias de viajes" OR "agencia de viajes" OR "pymes turísticas" OR "operadores turísticos") AND (adopción OR barreras OR implementación OR indicadores OR fidelización OR lealtad)
+Estado: Búsqueda nativa pendiente (en esta versión solo vía buscador web)
+
+=== Dialnet ===
+URL: https://dialnet.unirioja.es
+Idiomas: Español
+Campos: Título, resumen, materias
+Filtros: 2005–2026
+Cadena: ("gestión de relaciones con clientes" OR "gestión de la relación con el cliente" OR CRM) AND ("agencias de viajes" OR "agencia de viajes" OR "pymes turísticas" OR "operadores turísticos") AND (adopción OR barreras OR implementación OR indicadores OR fidelización OR lealtad)
+Estado: Búsqueda nativa pendiente
+
+=== Redalyc ===
+URL: https://www.redalyc.org
+Idiomas: Español + portugués
+Campos: Título, resumen, palabras clave
+Filtros: 2005–2026
+Cadena: ("gestión de relaciones con clientes" OR "gestión de la relación con el cliente" OR CRM) AND ("agencias de viajes" OR "agencia de viajes" OR "pymes turísticas" OR "operadores turísticos") AND (adopción OR barreras OR implementación OR indicadores OR fidelización OR lealtad)
+Estado: Búsqueda nativa pendiente
+
+=== Latindex (Catálogo 2.0) ===
+URL: https://www.latindex.org
+Idiomas: Directorio de revistas (no de artículos)
+Campos: Título/tema de la revista
+Filtros: Revistas vigentes
+Cadena: turismo OR hospitalidad OR "agencias de viajes" OR marketing
+Estado: Se usa para verificar calidad editorial de revistas candidatas, no para extraer artículos
+
+=== Lens.org ===
+URL: https://www.lens.org
+Idiomas: Inglés + español
+Campos: Título, resumen, palabras clave
+Filtros: 2005–2026; tipo: artículo
+Cadena: ("customer relationship management" OR "CRM system*" OR "e-CRM") AND ("travel agenc*" OR "tourism SME*" OR "small tourism enterprise*" OR "tour operator*") AND (adopt* OR implement* OR barrier* OR "critical success factor*" OR performance OR measur*)
+Estado: Búsqueda nativa pendiente; permite exportar CSV
+
+=== OpenAlex ===
+URL: https://openalex.org
+Idiomas: Inglés + español
+Campos: Título y resumen
+Filtros: 2005–2026
+Cadena: ("customer relationship management" OR "CRM system*" OR "e-CRM") AND ("travel agenc*" OR "tourism SME*" OR "small tourism enterprise*" OR "tour operator*") AND (adopt* OR implement* OR barrier* OR "critical success factor*" OR performance OR measur*)
+Estado: Búsqueda nativa pendiente; alternativa abierta a Scopus/WoS
+
+=== CORE ===
+URL: https://core.ac.uk
+Idiomas: Inglés + español
+Campos: Texto completo y metadatos
+Filtros: 2005–2026
+Cadena: ("gestión de relaciones con clientes" OR "gestión de la relación con el cliente" OR CRM) AND ("agencias de viajes" OR "agencia de viajes" OR "pymes turísticas" OR "operadores turísticos") AND (adopción OR barreras OR implementación OR indicadores OR fidelización OR lealtad)
+Estado: Alternativa para repositorios institucionales
+
+=== DOAJ ===
+URL: https://doaj.org
+Idiomas: Inglés + español
+Campos: Título, resumen
+Filtros: 2005–2026
+Cadena: ("gestión de relaciones con clientes" OR "gestión de la relación con el cliente" OR CRM) AND ("agencias de viajes" OR "agencia de viajes" OR "pymes turísticas" OR "operadores turísticos") AND (adopción OR barreras OR implementación OR indicadores OR fidelización OR lealtad)
+Estado: Complementaria para revistas de acceso abierto
+
+=== Google Scholar (solo complemento) ===
+URL: https://scholar.google.com
+Idiomas: Inglés + español
+Campos: Primeros 200 resultados
+Filtros: 2005–2026
+Cadena: ("customer relationship management" OR "CRM system*" OR "e-CRM") AND ("travel agenc*" OR "tourism SME*" OR "small tourism enterprise*" OR "tour operator*") AND (adopt* OR implement* OR barrier* OR "critical success factor*" OR performance OR measur*)
+Estado: Literatura gris etiquetada como nivel C
+
+NOTAS DE ADAPTACIÓN
+- Usar comillas para frases y * como comodín donde la interfaz lo permita.
+- Si la interfaz no admite paréntesis anidados, dividir en consultas simples y combinarlas en la bitácora.
+- La sigla CRM recupera literatura ajena (módulos cis-reguladores, dispositivos cardíacos): usar siempre la expresión completa junto a la sigla.
+- Registrar fecha, cadena exacta, filtros y n.º de resultados de cada ejecución en plantilla_busqueda_nativa.csv.
